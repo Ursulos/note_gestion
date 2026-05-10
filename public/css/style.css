@@ -1,0 +1,83 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  padding:50px 20px;
+}
+
+.container{
+  width:700px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+  border-radius:25px;
+  padding:30px;
+  color:white;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.add-note{
+  display:flex;
+  gap:10px;
+  margin-bottom:30px;
+}
+
+input{
+  flex:1;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  font-size:1rem;
+}
+
+button{
+  padding:14px 20px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  background:#3b82f6;
+  color:white;
+  font-size:1rem;
+}
+
+#notesContainer{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.note{
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:18px;
+  position:relative;
+}
+
+.note p{
+  margin-bottom:15px;
+  word-wrap:break-word;
+}
+
+.actions{
+  display:flex;
+  gap:10px;
+}
+
+.edit{
+  background:#22c55e;
+}
+
+.delete{
+  background:#ef4444;
+}
